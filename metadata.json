@@ -1,0 +1,6 @@
+{
+  "name": "Rutas de Colombia",
+  "description": "Simulador empresarial de transporte intermunicipal en Colombia con terminales reales, web scraping de rutas, minería de datos, compra de flotas y taquillas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
